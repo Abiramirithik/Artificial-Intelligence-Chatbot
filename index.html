@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Chatbot</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+<!-- ==========================
+     SIDEBAR
+========================== -->
+
+<div class="sidebar">
+
+    <div class="logo">
+        <i class="fa-solid fa-robot"></i>
+        <h2>AI Chatbot</h2>
+    </div>
+
+    <button id="newChat">
+        <i class="fa-solid fa-plus"></i>
+        New Chat
+    </button>
+
+    <button id="clearChat">
+        <i class="fa-solid fa-trash"></i>
+        Clear Chat
+    </button>
+
+    <button id="darkMode">
+        <i class="fa-solid fa-moon"></i>
+        Dark Mode
+    </button>
+
+</div>
+
+<!-- ==========================
+     MAIN CHAT
+========================== -->
+
+<div class="chat-container">
+
+    <!-- Header -->
+
+    <header>
+
+        <div class="header-left">
+
+            <i class="fa-solid fa-robot robot-icon"></i>
+
+            <div>
+
+                <h2>Artificial Intelligence Chatbot</h2>
+
+                <p class="status">
+                    <span class="online"></span>
+                    Online
+                </p>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- Chat Area -->
+
+    <div class="chat-box" id="chatBox">
+
+        <!-- Bot Message -->
+
+        <div class="message bot">
+
+            <img src="assets/bot.png" class="avatar">
+
+            <div class="text">
+
+                Hello 👋<br><br>
+
+                I am your AI Chatbot.<br>
+
+                Ask me anything.
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Typing -->
+
+    <div id="typing" class="typing">
+
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </div>
+
+    <!-- Input -->
+
+    <div class="input-area">
+
+        <button id="emojiBtn">
+
+            😊
+
+        </button>
+
+        <input
+            type="text"
+            id="userInput"
+            placeholder="Type your message...">
+
+        <button id="voiceBtn">
+
+            <i class="fa-solid fa-microphone"></i>
+
+        </button>
+
+        <button id="sendBtn">
+
+            <i class="fa-solid fa-paper-plane"></i>
+
+        </button>
+
+    </div>
+
+</div>
+
+<!-- JavaScript -->
+
+<script src="script.js"></script>
+
+</body>
+</html>
